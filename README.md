@@ -371,11 +371,17 @@ The following functionality was validated:
 
 ---
 
-# Author
+# Authors
 
 **Shreya**
 
 B.Tech Electronics and Communication Engineering (ECE)
+
+National Institute of Technology Karnataka (NITK), Surathkal
+
+**Vaishnavi**
+
+B.Tech Electrical and Electronics Engineering (EEE)
 
 National Institute of Technology Karnataka (NITK), Surathkal
 
